@@ -1,0 +1,1 @@
+export { default } from "file:///D:/map/2510000-clone/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
